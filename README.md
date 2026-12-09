@@ -129,7 +129,7 @@ Phishing Email Dataset by Naser Abdullah Alam, available through Kaggle.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/PhishGuard-AI.git
+git clone https://github.com/gunjan007bot/PhishGuard-AI.git
 cd PhishGuard-AI
 ```
 
