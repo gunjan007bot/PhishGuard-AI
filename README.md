@@ -102,3 +102,93 @@ Phishing Email Dataset by Naser Abdullah Alam, available through Kaggle.
 ---
 
 **Developed as an academic cybersecurity project.**
+
+
+## Application Screenshots
+
+### 1. Main Dashboard
+![PhishGuard AI Dashboard](screenshots/01-phishguard-dashboard.webp)
+
+### 2. Potential Phishing Detection
+![Phishing Detection Result](screenshots/02-phishing-result.webp)
+
+### 3. Legitimate Email Detection
+![Legitimate Email Result](screenshots/03-legitimate-result.webp)
+
+### 4. Analysis History
+![Analysis History](screenshots/04-analysis-history.webp)
+
+
+## Installation and Setup
+
+### Prerequisites
+- Python installed
+- Git installed
+- A local copy of the project
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/YOUR-USERNAME/PhishGuard-AI.git
+cd PhishGuard-AI
+```
+
+### 2. Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+Activate it on Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Prepare the Dataset
+
+Place the permitted phishing email dataset at:
+
+`data/raw/phishing_email.csv`
+
+The dataset is not included in this public repository.
+
+### 5. Train the Model
+
+```bash
+python src/train_model.py
+```
+
+The trained model should be generated at:
+
+`models/phishguard_model.pkl`
+
+### 6. Run PhishGuard AI
+
+```bash
+streamlit run app.py
+```
+
+### 7. Run Model Evaluation
+
+```bash
+python src/evaluate_model.py
+```
+
+Evaluation outputs are generated inside the `reports/` directory.
+
+## Important Limitations
+
+- The application analyses email text only.
+- It does not validate sender identity or email authentication.
+- It does not inspect attachments or verify URL reputation.
+- Displayed model scores are uncalibrated.
+- Dataset evaluation results do not guarantee real-world detection performance.
+
+This project is an educational cybersecurity prototype, not a production email security solution.
